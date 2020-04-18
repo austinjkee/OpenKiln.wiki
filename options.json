@@ -10,7 +10,13 @@
     ],
     "order": [
       "Home.md",
-      "Introduction.md"
+      "Introduction.md",
+      "Research.md",
+      "Use-Case-Diagrams.md",
+      "System-Design.md",
+      "Patterns.md",
+      "Developer-Implementation.md",
+      "Appendix.md"
     ]
   },
   "separator": "~",
