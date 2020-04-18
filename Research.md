@@ -85,3 +85,159 @@ Notes from Ferby:
 * Get some images and user stories, make research more concrete before starting the design doc
 * SMFL (reference library)
 * Come up with classes and objects to make UMLs for
+
+
+Existing application components and actions
+2D Painting/Modeling Tools
+
+
+
+*   Paint:
+    *   Color
+        *   Line Color
+        *   Fill Color
+        *   Color Picker
+    *   Copy/Paste &lt;- probably need Prototype
+    *   Text
+    *   Selection
+        *   Freeform and Rectangle
+    *   Lines
+        *   Different pens/strokes
+    *   Different shapes
+    *   Shapes
+        *   Freeform line
+        *   Straight line
+        *   Different programmed shapes with constraints
+        *   Functions:
+            *   Resize()
+            *   changeColor()
+            *   Rotate()
+    *   Erase
+        *   Follow mouse
+        *   Selected pieces
+    *   Window
+        *   New Window
+        *   Resize window
+        *   Zoom in on pieces of window
+        *   Black/White or Color
+        *   Size in pixels, inches, centimeters
+        *   Gridlines
+        *   Rulers
+    *   History of changes
+    *   
+
+3D Modeling
+
+
+
+*   Paint 3D:
+    *   Rotate individual objects
+        *   2D objects:
+            *   Rotate on z-axis
+        *   3D objects: 
+            *   Rotate on z-axis
+            *   Rotate on y-axis
+            *   Rotate on x-axis
+    *   Rotate entire picture
+        *   Obit along x, y and z axis
+    *   Objects:
+        *   Can create 3D objects anywhere
+        *   Can only create 2D objects on 3D objects not on canvas (well can but don’t exist really)
+        *   Can stick stickers onto 3D objects (wraps them around object)
+        *   Can make 2D objects/drawings into stickers
+        *   3D object Selection edit menu:
+            *   Copy
+            *   Paste
+            *   Cut
+            *   Rotate and Flip
+            *   Smooth (only in high display quality)
+            *   Multi select - to select more than one object but not necessarily all
+            *   Select all
+            *   Group and ungroup
+            *   Edit color
+        *   Sticker Object Selection edit menu:
+            *   Change finish
+            *   Opacity %
+            *   Rotate and flip
+            *   Make 3D
+            *   Magic Select
+            *   Can’t access after sticking on 3D object
+        *   2D object Selection edit menu:
+            *   Fill color
+                *   Solid or none
+            *   Line color
+                *   Solid or none
+            *   Thickness %
+            *   Opacity %
+            *   Change finish
+            *   Rotate & flip
+            *   Make 3D
+        *   2D test selection menu
+            *   Make Sticker
+            *   Magic select
+            *   Make 3D
+            *   Select all
+            *   Crop
+            *   Cut, copy, paste, delete
+            *   Rotate and flip
+    *   Window
+        *   Mixed Reality - put 3D objects in the camera view
+        *   3D view - view canvas and objects on canvas with view options
+            *   Pan
+            *   Orbit
+            *   Zoom
+        *   2D view - view objects on canvas smaller than window
+    *   Canvas
+        *   Transparent()
+        *   Can have it not exist
+        *   Rotate and flip
+    *   Can go from paint to paint 3D and keep the 2D artwork on the canvas
+    *   Selection box
+        *   Always facing the user
+    *   Magic Select
+        *   Pull 2D objects or an image out of canvas
+        *   Able to rotate like 3D object
+    *   Pens
+        *   Different pens/strokes for 2D drawing
+        *   Eraser to erase small areas not entire objects
+        *   Can draw on objects or canvas
+    *   Stickers
+        *   Pre-made/saved stickers
+        *   Textures
+        *   Saved stickers
+    *   2D objects
+        *   Straight line
+        *   Curve with 3 points (2 end points and radius pont)
+        *   2 point and 5 point squiggle lines
+        *   Premade shapes
+        *   Color
+    *   3D objects
+        *   3D object library
+        *   3D “doodle”
+            *   Tube
+                *   Type of tube
+                *   Thickness
+                *   Taper
+                *   Can’t change thickness, taper or shape of tube after creation
+            *   Soft edge
+            *   Hard edge
+        *   3D objects
+            *   Pre-made basic 3D shapes
+        *   3D models
+            *   Basic complex models like man, woman, dog, cat, and fish
+        *   Color
+            *   Color picker
+            *   Some basic colors
+        *   Finish
+    *   Text
+        *   2D text
+        *   3D text
+        *   Font
+        *   Color
+        *   Bold, Italic, Underline
+        *   Center
+        *   Background fill
+            *   Color
+    *   Effect
+        *   Change the color of window and where the light is coming from
+
