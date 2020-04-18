@@ -33,6 +33,10 @@ General Research
   * DirectX (https://developer.nvidia.com/directx)  
     * DirectX is a 3D graphics API used in virtually all games that can run on Windows. While used for creating video games, it can offer some insights into the 3D aspects of a drawing application that the other APIs were missing. DirectX includes features for Ray Tracing, Mesh Shading, Sampler Feedback, and more. While most of these things go over my head, it is helpful to know about what it would take to create high quality designs that might be needed by programmers. Plenty more information about all of these features can be found at the site above.  
 
+Some images I've found:
+![CAD Annotations](https://github.com/austinjkee/OpenKiln/blob/master/cad-annotations.PNG)
+![LeoPoly Annotations](https://github.com/austinjkee/OpenKiln/blob/master/leopoly-annotations.PNG)
+
 Use-Case Ideas  
 Since I don’t know which we’re looking for, I will split this into use-cases for programmers and for end-users.  
 * Actor: Programmer  
