@@ -8,9 +8,9 @@ General Research
 * * * Toolbar for each (editor: Draw, Add Shape, Copy, Delete, Import, Save) & (environment: Drag & Drop, Copy, Delete, Save)  
 * * * In each mode, and with each option selected on the toolbar, the application should respond to user clicks in various ways  
 * * An architecture application that operates from a variable viewpoint. Users can rotate the viewing plane as well as place objects, shapes and lines into free space. The elements of this application should be fixed. This application would need:  
-* * * Ability to switch between grid mode (display coordinates around screen for more technical placements) and free mode (view elements cleanly, like you would when exported elsewhere)  
-* * * Toolbar (Rotate Plane, Move Shapes, Add Shape, Copy, Delete, Import, Save)  
-* * * The selected toolbar element would determine whether mouse clicks work to move the screen, objects within the screen, or to perform one of other various functionalities  
+    * Ability to switch between grid mode (display coordinates around screen for more technical placements) and free mode (view elements cleanly, like you would when exported elsewhere)  
+    * Toolbar (Rotate Plane, Move Shapes, Add Shape, Copy, Delete, Import, Save)  
+    * The selected toolbar element would determine whether mouse clicks work to move the screen, objects within the screen, or to perform one of other various functionalities  
 * Now, what are the overarching themes or related points in the above application that can be extracted to my 3D drawing framework?  
 * * MODE: Determines which of various modes you are in and passes this information on to other objects or functions so that they can respond appropriately  
 * * COORDINATE SYSTEM: An origin must be defined, as well as a default  camera position relative to that origin. The coordinate system should be able to be swapped between Cartesian/polar/whatever else, and toggles should exist for enabling/disabling gridlines. Additionally, the camera position should be able to be rotated around this coordinate system as well as zoomed in and out, but it should always point directly at the origin. Implementation of these features (like whether they exist or not) can be varied by the internal application.  
