@@ -24,7 +24,8 @@ General Research
     * DELETE OBJECT: Click-and-release to highlight an object. Click-and-release again to remove this object from the screen.  
     * DRAW: Allows user to free-draw shapes. Applications can implement their own programs for solidifying user drawings into concrete objects, but the framework should know how to call these. Along with the draw feature should come a number of other features, like pen size, color, density, etc. and an eraser option.  
     * CLEAR ALL: Resets the entire canvas to be a blank screen again.  
-    * SAVE: Saves the creation as one of the available extension types to a location on the user’s computer/phone and stores this creation in the application’s database.  
+    * SAVE: Saves the creation as one of the available extension types to a location on the user’s computer/phone and stores this creation in the application’s database. 
+   
  * What are some real-world examples that could make use of our framework? **researching**  
    * Paint (2D):
      * Color
@@ -109,66 +110,66 @@ General Research
          * Crop
          * Cut, copy, paste, delete
          * Rotate and flip
-    *   Window
-        *   Mixed Reality - put 3D objects in the camera view
-        *   3D view - view canvas and objects on canvas with view options
-            *   Pan
-            *   Orbit
-            *   Zoom
-        *   2D view - view objects on canvas smaller than window
-    *   Canvas
-        *   Transparent()
-        *   Can have it not exist
-        *   Rotate and flip
-    *   Can go from paint to paint 3D and keep the 2D artwork on the canvas
-    *   Selection box
-        *   Always facing the user
-    *   Magic Select
-        *   Pull 2D objects or an image out of canvas
-        *   Able to rotate like 3D object
-    *   Pens
-        *   Different pens/strokes for 2D drawing
-        *   Eraser to erase small areas not entire objects
-        *   Can draw on objects or canvas
-    *   Stickers
-        *   Pre-made/saved stickers
-        *   Textures
-        *   Saved stickers
-    *   2D objects
-        *   Straight line
-        *   Curve with 3 points (2 end points and radius pont)
-        *   2 point and 5 point squiggle lines
-        *   Premade shapes
-        *   Color
-    *   3D objects
-        *   3D object library
-        *   3D “doodle”
-            *   Tube
-                *   Type of tube
-                *   Thickness
-                *   Taper
-                *   Can’t change thickness, taper or shape of tube after creation
-            *   Soft edge
-            *   Hard edge
-        *   3D objects
-            *   Pre-made basic 3D shapes
-        *   3D models
-            *   Basic complex models like man, woman, dog, cat, and fish
-        *   Color
-            *   Color picker
-            *   Some basic colors
-        *   Finish
-    *   Text
-        *   2D text
-        *   3D text
-        *   Font
-        *   Color
-        *   Bold, Italic, Underline
-        *   Center
-        *   Background fill
-            *   Color
-    *   Effect
-        *   Change the color of window and where the light is coming from
+     * Window
+       * Mixed Reality - put 3D objects in the camera view
+       * 3D view - view canvas and objects on canvas with view options
+         * Pan
+         * Orbit
+         * Zoom
+       * 2D view - view objects on canvas smaller than window
+     * Canvas
+       * Transparent()
+       * Can have it not exist
+       * Rotate and flip
+     * Can go from paint to paint 3D and keep the 2D artwork on the canvas
+     * Selection box
+       * Always facing the user
+     * Magic Select
+       * Pull 2D objects or an image out of canvas
+       * Able to rotate like 3D object
+     * Pens
+       * Different pens/strokes for 2D drawing
+       * Eraser to erase small areas not entire objects
+       * Can draw on objects or canvas
+     * Stickers
+       * Pre-made/saved stickers
+       * Textures
+       * Saved stickers
+     * 2D objects
+       * Straight line
+       * Curve with 3 points (2 end points and radius pont)
+       * 2 point and 5 point squiggle lines
+       * Premade shapes
+       * Color
+     * 3D objects
+       * 3D object library
+       * 3D “doodle”
+         * Tube
+           * Type of tube
+           * Thickness
+           * Taper
+           * Can’t change thickness, taper or shape of tube after creation
+         * Soft edge
+         * Hard edge
+       * 3D objects
+         * Pre-made basic 3D shapes
+       * 3D models
+         * Basic complex models like man, woman, dog, cat, and fish
+       * Color
+         * Color picker
+         * Some basic colors
+       * Finish
+     * Text
+       * 2D text
+       * 3D text
+       * Font
+       * Color
+       * Bold, Italic, Underline
+       * Center
+       * Background fill
+         * Color
+     * Effect
+       * Change the color of window and where the light is coming from
 
 
 
