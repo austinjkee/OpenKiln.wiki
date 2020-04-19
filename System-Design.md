@@ -10,3 +10,6 @@ The canvas and the toolbar are two separate sub systems that interact with each 
   
 Shape creation can best be accomplished by using a hybrid composite-builder pattern. The composite base can exist as either a leaf (one of the default shapes) or as a composite (a custom object made up of other leaves and composites). In creating these composite objects, the builder pattern can be used to easily add shapes to existing objects. Default objects with more complexity could also be defined by a specific builder algorithm. The prototype function can also be effectively welded into this design for easy copying of objects, regardless of whether they are a leaf or a composite. Finally, the canvas itself could be worked into this design as the overarching composite that holds all other elements as its children.
 ![Composite-Builder-Prototype Implementation](https://github.com/austinjkee/OpenKiln/blob/master/comp-build-proto.PNG)
+
+**Sarah Wheeler**
+(https://github.com/austinjkee/OpenKiln/blob/master/toolbarCanvas.PNG)
