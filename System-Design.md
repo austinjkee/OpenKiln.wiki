@@ -12,4 +12,4 @@ Shape creation can best be accomplished by using a hybrid composite-builder patt
 ![Composite-Builder-Prototype Implementation](https://github.com/austinjkee/OpenKiln/blob/master/comp-build-proto.PNG)
 
 **Sarah Wheeler**
-(https://github.com/austinjkee/OpenKiln/blob/master/toolbarCanvas.PNG)
+![Toolbar-Canvas Memento Composite Observer](https://github.com/austinjkee/OpenKiln/blob/master/toolbarCanvas.PNG)
