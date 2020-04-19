@@ -4,4 +4,5 @@
 
 **Olivia Dunbar**
 The canvas and the toolbar are two separate sub systems that interact with each other through the client.
+![Sequence Diagram - Draw Shape](https://github.com/austinjkee/OpenKiln/blob/master/draw%20shape%20sequence%20diagram.PNG)
 
