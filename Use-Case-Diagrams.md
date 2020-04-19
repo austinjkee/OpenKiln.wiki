@@ -8,3 +8,5 @@ This can best be accomplished by using a hybrid composite-builder pattern. The c
 
 **Olivia Dunbar**
 An end-user and a developer interact with similar the system for similar use cases. The biggest difference is that the developer will extend upon the use cases available in the base code to design a system that they want. On the other hand, the end-user will be able to preform the actions from the use case diagram below.![](https://github.com/austinjkee/OpenKiln/blob/master/Canvas%20Use%20Case.PNG)
+
+For the toolbar, the developer and the end-user interact with the toolbar similarly to the canvas. The toolbar changes the characteristics of the shapes that are to be rendered onto the canvas. The user can select the shape the user wants to draw as well as the color the user wants the shape to be. The user will also be able to select the pen thickness and the mode for interacting with the canvas. The drawing mode allows the user to draw shapes on the canvas whereas the selector mode allows the user to select the shapes and rotate the canvas. ![](https://github.com/austinjkee/OpenKiln/blob/master/Use%20Case%20Toolbar.PNG)
