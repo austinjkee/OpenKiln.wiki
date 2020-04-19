@@ -5,3 +5,6 @@ An end-user wants to create objects to add to their canvas. These objects can ei
   
 This can best be accomplished by using a hybrid composite-builder pattern. The composite base can exist as either a leaf (one of the default shapes) or as a composite (a custom object made up of other leaves and composites). In creating these composite objects, the builder pattern can be used to easily add shapes to existing objects. Further, the canvas itself could easily be incorporated into this tree as the overarching composite pattern that holds the rest.  
 ![Composite-Builder implementation for the above use-case](https://github.com/austinjkee/OpenKiln/blob/master/comp-builder.PNG)
+
+**Olivia Dunbar**
+An end-user and a developer interact with similar the system for similar use cases. The biggest difference is that the developer will extend upon the use cases available in the base code to design a system that they want. On the other hand, the end-user will be able to preform the actions from the use case diagram below.![](https://github.com/austinjkee/OpenKiln/blob/master/Canvas%20Use%20Case.PNG)
