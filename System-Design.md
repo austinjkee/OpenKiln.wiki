@@ -5,4 +5,4 @@
 **Olivia Dunbar**
 The canvas and the toolbar are two separate sub systems that interact with each other through the client.
 
-![]('./draw shape sequence diagram.PNG')
+![]('draw shape sequence diagram.PNG')
