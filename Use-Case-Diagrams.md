@@ -13,6 +13,9 @@ Copying a shape can be more complex as shapes can sometimes be made up of a hier
   
 **Use Case - Get Measurements**  
 For real-world applicability, we also want the end-users of our framework to be able to convert their 3D designs into real-world shapes by obtaining measurements. Developers would be able to attach their own conversion system to our default coordinate system to convert the coordinates of an object into measurements for applications like 3D printing or architectural design.  
+   
+Here is a Use Case Diagram for the Shape Creation subsystem:  
+![Shape Creation Use Case Diagram](https://github.com/austinjkee/OpenKiln/blob/master/Use%20Case%20Shapes.PNG)  
   
 **Olivia Dunbar**  
 An end-user and a developer interact with the system in similar ways. The biggest difference is that the developer will extend upon the use cases available in the base code to design a system that they want. On the other hand, the end-user will be able to preform the actions from the use case diagram below. The canvas has the ability to pull the measurements based on the canvas coordinates for the developer. The developer will also be able to extend the measurements to change how the canvas is laid out measurement wise as well as to make shapes based on measurements. This extension will be explored later on. The canvas also has the ability to limit interactions based on the mode set by the toolbar. For the drawing mode, the user will be able to draw on the canvas and the canvas will render the user's additions to the canvas. In the selector/rotate mode, the user will be able to select objects on the canvas as well as rotate the entire canvas along the x, y and z axis. The canvas also has the ability to save the canvas to be pulled up later as well as make a new canvas. The canvas also has the ability to open a saved canvas.![](https://github.com/austinjkee/OpenKiln/blob/master/Use%20Case%20-%20Canvas.PNG)
