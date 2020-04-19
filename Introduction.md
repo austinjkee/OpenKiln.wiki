@@ -1,1 +1,1 @@
-Welcome to the OpenKiln wiki!
+OpenKiln is an object-oriented 3D modelling framework. Its templated elements include a canvas for drawing, a toolbar, and a system for creating complex objects. Developers can extract this framework to whatever application they are building, be it architecture, video game design, or 3D manufacturing. This framework has been developed for the course CIS4930 - Design Patterns offered at the University of Florida.
