@@ -1,8 +1,21 @@
 these should be key scenarios that have been finalized by the team depicting major user interactions of an end product, NOT your progress pieces (thats later)
 
 ### Subsystem: Shape Creation ###   
-An end-user wants to create objects to add to their canvas. These objects can either be from the existing set of default objects or their own custom object made up of default objects.
   
+**Use Case - Create Shape**  
+Shapes in our framework will exist as objects containing data specific to that shape. Some of this data will be universal amongst all shapes, like color, opacity, and center coordinates. Other data will be specific to the kind of shape - for example, a rectanglular prism would need a length, width, and height, while a sphere would need just a radius. Creating shapes will employ the Builder pattern, as a key feature of our framework will be complex objects. We want shapes to be able to be composed of other shapes, and as such the Builder pattern could be used very efficiently to combine simple shapes into higher-order ones in a templated or customized manner. In keeping with this hierarchical idea, shape creation would also employ the Composite pattern, so that shapes could either belong to larger, more complex objects or exist on their own as leaves.  
+  
+**Use Case - Change Color/Change Size/Move Object**  
+The color and size of shapes will again be data contained inside that shape object. Developers will be able to incorporate their own user-friendly mechanisms for modifying the size and color of an object with ease. All shapes will also have x, y, and z coordinates representing the center of the object. Moving an object will simply involve adjusting these coordinates.  
+  
+**Use Case - Copy Object**  
+Copying a shape can be more complex as shapes can sometimes be made up of a hierarchy of other shapes. To satisfy this, the Prototype pattern is built-in to the Composite tree so that copying a composite shape also copies all of its children. This is done by adding a clone() function to the component interface that all shapes inherit from.  
+  
+**Use Case - Get Measurements**  
+For real-world applicability, we also want the end-users of our framework to be able to convert their 3D designs into real-world shapes by obtaining measurements. Developers would be able to attach their own conversion system to our default coordinate system to convert the coordinates of an object into measurements for applications like 3D printing or architectural design.  
+  
+Here is a use-case diagram for the Shape Creation subsystem:  
+![Shape Creation Use Case Diagram](https://github.com/austinjkee/OpenKiln/blob/master/Use%20Case%20Shapes.PNG)  
 This can best be accomplished by using a hybrid composite-builder pattern. The composite base can exist as either a leaf (one of the default shapes) or as a composite (a custom object made up of other leaves and composites). In creating these composite objects, the builder pattern can be used to easily add shapes to existing objects. Default objects with more complexity could also be defined by a specific builder algorithm. The prototype function can also be effectively welded into this design for easy copying of objects, regardless of whether they are a leaf or a composite. Finally, the canvas itself could be worked into this design as the overarching composite that holds all other elements as its children.
 ![Composite-Builder-Prototype Implementation](https://github.com/austinjkee/OpenKiln/blob/master/comp-build-proto.PNG)
 
