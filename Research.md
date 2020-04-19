@@ -2,7 +2,7 @@ OpenKiln Research
 
 General Research  
 * What is a framework? A framework is a means of programming that implements inversion of control. This means that a number of different programs can all run through the same framework but implement different code/functions and thereby achieve different results. When building a framework, the framework should not know the details of the underlying application, but should instead respond to actions by the user or network and call the appropriate subroutines.  
-* How does this apply to the drawing application? The first step is to envision a variety of different implementations of this framework. Some ideas are:  
+* What are some example programs that could utilize a 3D modelling framework?  
   * A modelling application that operates from a fixed viewpoint. From here, users can drag and drop their models to create a 3D environment. These models should additionally move and respond to other variables. This application would need:  
     * Ability to switch between editor mode (create models: user can draw or import models from online) and environment mode (user can drag-and-drop models into the environment)  
     * Toolbar for each (editor: Draw, Add Shape, Copy, Delete, Import, Save) & (environment: Drag & Drop, Copy, Delete, Save)  
@@ -11,7 +11,7 @@ General Research
     * Ability to switch between grid mode (display coordinates around screen for more technical placements) and free mode (view elements cleanly, like you would when exported elsewhere)  
     * Toolbar (Rotate Plane, Move Shapes, Add Shape, Copy, Delete, Import, Save)  
     * The selected toolbar element would determine whether mouse clicks work to move the screen, objects within the screen, or to perform one of other various functionalities  
-* Now, what are the overarching themes or related points in the above application that can be extracted to my 3D drawing framework?  
+* What themes/ elements can be drawn from the above ideas?
   * MODE: Determines which of various modes you are in and passes this information on to other objects or functions so that they can respond appropriately  
   * COORDINATE SYSTEM: An origin must be defined, as well as a default  camera position relative to that origin. The coordinate system should be able to be swapped between Cartesian/polar/whatever else, and toggles should exist for enabling/disabling gridlines. Additionally, the camera position should be able to be rotated around this coordinate system as well as zoomed in and out, but it should always point directly at the origin. Implementation of these features (like whether they exist or not) can be varied by the internal application.  
   * TOOLBAR SELECTION: The various toolbar features should be given icons to place on the screen, and selecting each should modify the program’s behavior. Keyboard shortcuts can also be added to select these options.  
