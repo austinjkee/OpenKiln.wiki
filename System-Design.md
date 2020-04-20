@@ -18,3 +18,10 @@ The toolbar has an instance of the canvas, and the observer pattern is an effect
 The saving and undoing features of the project can best be accomplished with the memento design pattern, which allows the toolbar to keep track of the canvas's history and restore a previous version if the undo feature is called upon. In this implementation, the memento class is nested inside of the canvas class so that the canvas has access to the properties of the memento. The toolbar stores the history in the form of a stack of mementos, and every time a change is made and rendered to the screen, a snapshot of the canvas's current state is added to this stack so that the user has the ability to revert at any point.
 
 ![Toolbar-Canvas Memento Composite Observer](https://github.com/austinjkee/OpenKiln/blob/master/toolbarCanvas.PNG)
+
+** David Jaworski **
+
+In order to provide a way for users to export their project to a variety of different formats, the decorator pattern was used. The ability to change the file type of a project would likely prove useful because the end-use of the framework changes by user (for example, different 3D printing technologies require different file types and the programmer may want the framework to be compatible with more than one technology). Different decorators exist to convert the project data to the user's desired file type. This conversion process entails altering the meta data associated with the file so that the operating system can read the file in the appropriate manner. The decorator was chosen because it allows for a relatively easy extension of the code, which would be beneficial if the programmer wanted to add another file format to the framework. The decorator also allows for changes to the file to be made dynamically. The toolbar controls the export method, but control of file conversion is given to the project decorators, making the code cleaner and easier to work with.
+
+
+![Decorator for exporting project to different formats](https://github.com/austinjkee/OpenKiln/blob/master/revisedDec.PNG)
